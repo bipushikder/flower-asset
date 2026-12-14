@@ -4,5 +4,52 @@
     box-sizing: border-box;
 }
 body{
+    max-width: 1920px;
   font-family: "Lato", sans-serif;
+}
+/* shared class  */
+.size-content{
+    width: 75%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.btn{
+    color: #ffffff;
+    background-color: #e55473;
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 20px 43px;
+    border-radius: 8px;
+    border: none;
+}
+/* main  */
+
+/* header section  */
+header{
+    background-color: rgba(229,84,115,0.1);
+    padding-top: 50px;
+}
+.banner-container{
+    display: flex;
+    gap: 97px;
+}
+.banner-text{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-content: center;
+}
+.banner-text h1{
+    color: #272727FF;
+    font-size: 4em;
+    font-weight: 800;
+}
+.banner-text p{
+    color: #27272799;
+    font-size: 1.2em;
+    line-height: 1.5em;
+}
+.banner-images{
+    width: 100%;
+    vertical-align: middle;
 }
