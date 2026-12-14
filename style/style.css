@@ -17,7 +17,7 @@ body{
     display: flex;
 }
 /* padding- top- 128 px  */
-.delivery, .instagram, .latest{
+.delivery, .instagram, .latest, footer{
     padding-top: 128px;
 }
 .all-h2-tag{
@@ -144,4 +144,20 @@ header{
     padding: 22px 513px 22px 22px;
     border-radius: 8px;
     border: none;
+}
+/* footer  */
+.footer-container{
+    text-align: center;
+    background: #000;
+    padding: 128px 0;
+}
+.footer-container h2{
+    color: #ffffff;
+    font-weight: 900;
+    padding-bottom: 24px;
+}
+.footer-container p{
+    color: #ffffff;
+    padding-bottom: 32px;
+
 }
