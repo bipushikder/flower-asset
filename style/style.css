@@ -13,6 +13,22 @@ body{
     max-width: 1440px;
     margin: 0 auto;
 }
+.d-flex{
+    display: flex;
+}
+/* padding- top- 128 px  */
+.delivery, .instagram, .latest{
+    padding-top: 128px;
+}
+.all-h2-tag{
+     font-size: 2.5em;
+    color: #272727;
+}
+.all-p-tag{
+    color: #27272799;
+    font-size: 1.2em;
+    line-height: 1.5em;
+}
 .btn{
     color: #ffffff;
     background-color: #e55473;
@@ -30,7 +46,6 @@ header{
     padding-top: 50px;
 }
 .banner-container{
-    display: flex;
     gap: 97px;
 }
 .banner-text{
@@ -44,37 +59,27 @@ header{
     font-size: 4em;
     font-weight: 800;
 }
-.banner-text p{
-    color: #27272799;
-    font-size: 1.2em;
-    line-height: 1.5em;
-}
 .banner-images{
     width: 100%;
     vertical-align: middle;
 }
-
 /* featured section  */
 .featured-container{
-    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding-top: 178px;
 }
-.featured-header h3{
-    font-size: 2.5em;
-    color: #272727;
+.featured-header h2{
+    /* font-size: 2.5em;
+    color: #272727; */
     padding-bottom: 24px;  
 }
 .featured-header p{
-    font-size: 1em;
-    color: #27272799; 
     padding-bottom: 48px;  
 }
 .featured-images{
-    display: flex;
     gap: 24px;
 }
 .featured-images img{
@@ -83,4 +88,60 @@ header{
     padding: 110px 76px 0;
     background-color: antiquewhite;
     border-radius: 40% 40% 0 0;
+}
+/* delivery section  */
+.delivery-content{
+    background-color: rgba(39,39,39,0.05);
+    padding: 86px 175px;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 100px;
+    text-align: center;
+}
+.delivery-content p{
+    padding-top: 24px;
+    font-size: 1.5em;
+}
+
+/* deal section  */
+.deal{
+    background-color: rgba(229,84,115,0.1);
+    margin-top: 128px;
+    padding: 100px;
+}
+.deal-container{
+    justify-content: center;
+    align-items: center;
+    gap: 186px;
+}
+.deal-heading{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+/* instagram section  */
+.instagram-container{
+    text-align: center;
+}
+.instagram p{
+    padding: 24px 0 48px;
+}
+.instagram-images{
+    gap: 24px;
+}
+/* latest section  */
+.latest-container{
+    background-image: url("../images/Rectangle9.png");
+    background-repeat: no-repeat;
+    /* background-position: center; */
+    background-size: cover;
+    text-align: center;
+    padding: 122px;
+    flex-direction: column;
+    gap: 16px;
+}
+.latest-container input{
+    padding: 22px 513px 22px 22px;
+    border-radius: 8px;
+    border: none;
 }
