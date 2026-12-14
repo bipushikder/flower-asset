@@ -9,6 +9,7 @@ body{
 }
 /* shared class  */
 .size-content{
+    /* width: 75%; */
     max-width: 1440px;
     margin: 0 auto;
 }
@@ -51,4 +52,35 @@ header{
 .banner-images{
     width: 100%;
     vertical-align: middle;
+}
+
+/* featured section  */
+.featured-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 178px;
+}
+.featured-header h3{
+    font-size: 2.5em;
+    color: #272727;
+    padding-bottom: 24px;  
+}
+.featured-header p{
+    font-size: 1em;
+    color: #27272799; 
+    padding-bottom: 48px;  
+}
+.featured-images{
+    display: flex;
+    gap: 24px;
+}
+.featured-images img{
+    width: 468px;
+    height: 510px;
+    padding: 110px 76px 0;
+    background-color: antiquewhite;
+    border-radius: 40% 40% 0 0;
 }
